@@ -4,7 +4,7 @@ import { getListTasksQueryKey } from "@workspace/api-client-react";
 import StatsBar from "@/components/StatsBar";
 import TaskCard from "@/components/TaskCard";
 import { Input } from "@/components/ui/input";
-import { Search, SlidersHorizontal, PlusCircle } from "lucide-react";
+import { Search, SlidersHorizontal, PlusCircle, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Link } from "wouter";
