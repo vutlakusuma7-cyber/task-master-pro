@@ -198,7 +198,7 @@ export default function TaskForm() {
                 render={({ field }) => (
                   <FormItem>
                     <FormLabel className="font-semibold">Priority</FormLabel>
-                    <Select onValueChange={field.onChange} defaultValue={field.value}>
+                    <Select onValueChange={field.onChange} value={field.value}>
                       <FormControl>
                         <SelectTrigger className="bg-background/50">
                           <SelectValue placeholder="Select a priority" />
