@@ -4,7 +4,7 @@ import { getListTasksQueryKey } from "@workspace/api-client-react";
 import StatsBar from "@/components/StatsBar";
 import TaskCard from "@/components/TaskCard";
 import { Input } from "@/components/ui/input";
-import { Search, SlidersHorizontal, PlusCircle, CheckCircle2 } from "lucide-react";
+import { Search, SlidersHorizontal, PlusCircle, CircleCheckBig } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Link } from "wouter";
@@ -81,7 +81,7 @@ export default function Board() {
         ) : tasks?.length === 0 ? (
           <div className="flex flex-col items-center justify-center py-16 px-4 text-center border-2 border-dashed border-border/50 rounded-2xl bg-card/30 animate-in fade-in-0 zoom-in-95">
             <div className="bg-primary/10 p-4 rounded-full mb-4">
-              <CheckCircle2 className="h-8 w-8 text-primary opacity-80" />
+              <CircleCheckBig className="h-8 w-8 text-primary opacity-80" />
             </div>
             <h3 className="text-xl font-bold tracking-tight mb-2">No tasks found</h3>
             <p className="text-muted-foreground mb-6 max-w-md">
